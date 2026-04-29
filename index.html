@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>José Antonio Intzin López — Full Stack & DevOps</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+
+<div id="barra-carga"></div>
+<div id="puntero"></div>
+<div id="aura"></div>
+<canvas id="particulas" style="position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.35"></canvas>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav-marca">JAI<span>.</span>López</a>
+  <ul class="nav-menu">
+    <li><a href="#habilidades">Stack</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#experiencia">Experiencia</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-izq">
+    <div class="rol-chip"><div class="rol-punto"></div>DevOps Engineer &amp; Full Stack Developer</div>
+    <h1 class="nombre">
+      <span class="nombre-linea"><em>José</em> Antonio</span>
+      <span class="nombre-linea">Intzin López</span>
+    </h1>
+    <p class="descripcion">
+      Ingeniero Entornos Virtuales y Negocios Digitales, especializado en DevOps y desarrollo Full Stack.
+      Administración de servidores Linux/Windows, despliegue de sistemas,
+      mantenimiento de plataformas empresariales y solución de problemas en entornos productivos.
+    </p>
+    <div class="botones">
+      <a href="#proyectos" class="btn-lleno">Ver proyectos</a>
+      <a href="#contacto" class="btn-borde">Contactar</a>
+    </div>
+  </div>
+  <div class="hero-media">
+    <img src="jose.jpg" class="hero-img">
+  </div>
+  <div class="hero-der">
+    <div class="terminal">
+      <div class="term-header">
+        <div class="term-dots">
+          <div class="term-dot c"></div>
+          <div class="term-dot m"></div>
+          <div class="term-dot e"></div>
+        </div>
+        <div class="term-titulo">josai@devbox:~ — bash</div>
+      </div>
+      <div class="term-body" id="term-body"></div>
+    </div>
+  </div>
+
+  <div class="scroll-pista"><div class="scroll-linea"></div>scroll</div>
+</div>
+
+<!-- 01 HABILIDADES -->
+<section class="seccion" id="habilidades">
+  <div class="seccion-cabeza">
+    <span class="seccion-num">01</span>
+    <h2 class="seccion-titulo">Stack tecnológico</h2>
+  </div>
+
+  <div class="habilidades-rejilla">
+    <div class="habilidad">
+      <div class="hab-icono">
+        <!-- Backend -->
+        <svg fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="6" rx="2"/>
+          <rect x="3" y="14" width="18" height="6" rx="2"/>
+        </svg>
+      </div>
+      <div>
+        <div class="hab-cat">Backend</div>
+        <div class="hab-nombre">PHP, Laravel,<br>Node.js, .NET</div>
+        <div class="hab-detalle">APIs REST · arquitectura MVC · autenticación</div>
+        <div class="hab-barra">
+          <div class="hab-fill" style="--nivel:92%"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="habilidad">
+      <div class="hab-icono">
+        <!-- Frontend -->
+        <svg fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <path d="M4 4h16v16H4z"/>
+          <path d="M4 9h16"/>
+        </svg>
+      </div>
+      <div>
+        <div class="hab-cat">Frontend</div>
+        <div class="hab-nombre">JavaScript, React<br>Vue.js, Angular</div>
+        <div class="hab-detalle">HTML5, CSS3 · interfaces dinámicas · UX</div>
+        <div class="hab-barra">
+          <div class="hab-fill" style="--nivel:85%"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="habilidad">
+      <div class="hab-icono">
+        <!-- Base de datos -->
+        <svg fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="8" ry="3"/>
+          <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+          <path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+        </svg>
+      </div>
+      <div>
+        <div class="hab-cat">Base de datos</div>
+        <div class="hab-nombre">MySQL,<br>SQL Server</div>
+        <div class="hab-detalle">modelado relacional · optimización</div>
+        <div class="hab-barra">
+          <div class="hab-fill" style="--nivel:88%"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="habilidad">
+      <div class="hab-icono">
+        <!-- DevOps -->
+        <svg fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <path d="M4 12h4l2 4 4-8 2 4h4"/>
+        </svg>
+      </div>
+      <div>
+        <div class="hab-cat">DevOps</div>
+        <div class="hab-nombre">Linux, Windows Server,<br>CI/CD</div>
+        <div class="hab-detalle">deploy · servidores · monitoreo</div>
+        <div class="hab-barra">
+          <div class="hab-fill" style="--nivel:90%"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="habilidad">
+      <div class="hab-icono">
+        <!-- Git / Versionado -->
+        <svg fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <circle cx="6" cy="6" r="2"/>
+          <circle cx="18" cy="6" r="2"/>
+          <circle cx="12" cy="18" r="2"/>
+          <path d="M8 6h8M6 8v6l6 4"/>
+        </svg>
+      </div>
+      <div>
+        <div class="hab-cat">Control de versiones</div>
+        <div class="hab-nombre">Git, GitHub,<br>GitLab</div>
+        <div class="hab-detalle">ramas · merge · colaboración</div>
+        <div class="hab-barra">
+          <div class="hab-fill" style="--nivel:95%"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="habilidad">
+      <div class="hab-icono">
+        <!-- Scripting -->
+        <svg fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <path d="M8 9l3 3-3 3"/>
+          <path d="M13 15h3"/>
+        </svg>
+      </div>
+      <div>
+        <div class="hab-cat">Scripting</div>
+        <div class="hab-nombre">Python</div>
+        <div class="hab-detalle">automatización · scripts</div>
+        <div class="hab-barra">
+          <div class="hab-fill" style="--nivel:60%"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 02 PROYECTOS -->
+<div class="sep"><div class="sep-num" data-n="02"></div></div>
+<section class="seccion" id="proyectos">
+  <div class="seccion-cabeza"><span class="seccion-num">02</span><h2 class="seccion-titulo">Proyectos destacados</h2></div>
+  <div class="proyectos-lista" id="lista-proyectos"></div>
+</section>
+
+<!-- 03 EXPERIENCIA -->
+<div class="sep"><div class="sep-num" data-n="03"></div></div>
+<section class="seccion" id="experiencia">
+  <div class="seccion-cabeza"><span class="seccion-num">03</span><h2 class="seccion-titulo">Experiencia profesional</h2></div>
+  <div class="experiencias">
+    <div class="exp">
+      <div>
+        <div class="exp-periodo">2026 — Presente</div>
+        <div class="exp-empresa">Montenegro Editores</div>
+        <div class="exp-cargo-sm">Auxiliar de Programación</div>
+      </div>
+      <div>
+        <div class="exp-cargo-big">Soporte Web y TI · Desarrollo de sistemas</div>
+        <p class="exp-desc">Responsable del mantenimiento, modernización y despliegue de sistemas web empresariales. Trabajo con plataformas propias y de terceros, resolviendo problemas complejos en entornos productivos y proponiendo soluciones modernas para sistemas legacy.</p>
+        <div class="exp-puntos">
+          <div class="exp-punto">Sistemas web con autenticación, roles y permisos</div>
+          <div class="exp-punto">CRUDs y herramientas digitales (catálogos, calculadoras)</div>
+          <div class="exp-punto">Bases de datos MySQL y SQL Server</div>
+          <div class="exp-punto">Servidores Linux: Ubuntu y CentOS</div>
+          <div class="exp-punto">Apache, Nginx, PHP, MySQL · configuración completa</div>
+          <div class="exp-punto">Certificados SSL y gestión de dominios</div>
+          <div class="exp-punto">Migración de sistemas legacy a PHP actual</div>
+          <div class="exp-punto">APIs: Google Maps, Google Analytics</div>
+          <div class="exp-punto">Gestión de proyectos de terceros</div>
+          <div class="exp-punto">Optimización de plataformas empresariales</div>
+        </div>
+      </div>
+    </div>
+    <div class="exp">
+      <div>
+        <div class="exp-periodo">Anterior</div>
+        <div class="exp-empresa">ATI Tecnología Integrada</div>
+        <div class="exp-cargo-sm">Técnico de Soporte y Desarrollo</div>
+      </div>
+      <div>
+        <div class="exp-cargo-big">Soporte técnico especializado · Desarrollo web</div>
+        <p class="exp-desc">Soluciones tecnológicas integrando hardware, software y sistemas web para clientes empresariales.</p>
+        <div class="exp-puntos">
+          <div class="exp-punto">Mantenimiento preventivo y correctivo de equipos</div>
+          <div class="exp-punto">Video wall, proyectores, pizarrones interactivos</div>
+          <div class="exp-punto">Windows Server e IIS</div>
+          <div class="exp-punto">Sistemas para gestión de servicios y garantías</div>
+          <div class="exp-punto">Actualización de plataformas digitales</div>
+          <div class="exp-punto">Asesoramiento técnico a clientes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 EDUCACIÓN -->
+<div class="sep"><div class="sep-num" data-n="04"></div></div>
+<section class="seccion">
+  <div class="seccion-cabeza"><span class="seccion-num">04</span><h2 class="seccion-titulo">Formación académica</h2></div>
+  <div class="edu-rejilla">
+    <div class="edu-item">
+      <div class="edu-anio">2019 – 2021</div>
+      <div class="edu-titulo">Ingeniería en Entornos Virtuales y Negocios Digitales</div>
+      <div class="edu-esc">Universidad Tecnológica de la Selva</div>
+    </div>
+    <div class="edu-item">
+      <div class="edu-anio">2018 – 2019</div>
+      <div class="edu-titulo">Técnico Superior Universitario en Entornos Virtuales</div>
+      <div class="edu-esc">Universidad Tecnológica de la Selva</div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 CONTACTO -->
+<div class="sep"><div class="sep-num" data-n="05"></div></div>
+<section class="seccion" id="contacto">
+  <div class="contacto-bloque">
+    <div>
+      <h2 class="contacto-titulo">¿Tienes un<br><em>proyecto?</em></h2>
+      <p class="contacto-sub">Disponible para nuevas oportunidades y proyectos freelance. Respondo en menos de 24 horas.</p>
+    </div>
+    <div class="contacto-enlaces">
+      <a href="mailto:josai.lopz@gmail.com" class="contacto-enlace">
+        <div><div class="ce-label">Email</div><div class="ce-valor">josai.lopz@gmail.com</div></div>
+        <span class="ce-flecha">↗</span>
+      </a>
+      <a href="tel:3330107715" class="contacto-enlace">
+        <div><div class="ce-label">Teléfono</div><div class="ce-valor">33 3010 7715</div></div>
+        <span class="ce-flecha">↗</span>
+      </a>
+      <a href="https://github.com/josaiLopz" target="_blank" class="contacto-enlace">
+        <div><div class="ce-label">GitHub</div><div class="ce-valor">github.com/josaiLopz</div></div>
+        <span class="ce-flecha">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-copy">© 2026 José Antonio Intzin López</div>
+  <div class="f-stack">PHP · Laravel · Node.js · MySQL · Linux</div>
+</footer>
+
+<div id="lightbox">
+  <button id="lb-cerrar">Cerrar ✕</button>
+  <img id="lb-imagen" src="" alt="">
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>
